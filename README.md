@@ -1,6 +1,6 @@
 Cleaning Company
 
-> **Professional Cleaning Ser
+> **Professional Cleaning S
 
 **Live Site:** [sterlux-cleaning-company.vercel.app](https://sterlux-cleaning-company.vercel.app)
 
